@@ -1,0 +1,9 @@
+import 'package:flutter/material.dart';
+import 'lessons_screen.dart';
+
+class MainScreen extends StatelessWidget {
+  const MainScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => const LessonsScreen();
+}

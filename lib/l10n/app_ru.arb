@@ -1,0 +1,212 @@
+{
+  "@@locale": "ru",
+
+  "appTitle": "Русский-Узбек",
+
+  "navLessons": "Уроки",
+  "navStatistics": "Статистика",
+  "navProfile": "Профиль",
+
+  "lessonsTitle": "Уроки",
+  "lessonProgressLabel": "{total} карточек · Изучено: {learned}",
+  "@lessonProgressLabel": {
+    "placeholders": {
+      "total": { "type": "int" },
+      "learned": { "type": "int" }
+    }
+  },
+  "lessonStart": "Начать",
+
+  "selectMode": "Выберите режим",
+  "wordsInLesson": "{count} слов в уроке",
+  "@wordsInLesson": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "modeViewTitle": "Просмотр",
+  "modeViewSubtitle": "Знакомство со словами",
+  "modeViewDescription": "Ознакомьтесь с новыми словами",
+
+  "modeLearnTitle": "Изучение",
+  "modeLearnSubtitle": "Флэш-карты",
+  "modeLearnDescription": "Запомните переводы слов",
+
+  "modePracticeTitle": "Практика",
+  "modePracticeSubtitle": "Письмо на русском",
+  "modePracticeDescription": "Напишите слова на русском",
+
+  "modeTestTitle": "Тест",
+  "modeTestSubtitle": "Проверка знаний",
+  "modeTestDescription": "Проверьте свои знания",
+
+  "tapToSeeTranslation": "Нажмите, чтобы увидеть перевод",
+  "showAll": "Показать все",
+  "buttonNext": "Далее",
+  "buttonFinish": "Завершить",
+  "buttonCheck": "Проверить",
+  "buttonRepeat": "Пройти ещё раз",
+  "buttonAnotherMode": "Выбрать другой режим",
+  "buttonBackToLessons": "Вернуться к урокам",
+  "buttonContinue": "Продолжить",
+
+  "chooseCorrectTranslation": "Выберите правильный перевод",
+  "writeTranslationInRussian": "Напишите перевод на русском",
+  "enterTranslationHint": "Введите перевод...",
+  "exampleLabel": "Пример:",
+
+  "answerCorrect": "Верно!",
+  "answerWrong": "Правильный ответ: {answer}",
+  "@answerWrong": {
+    "placeholders": {
+      "answer": { "type": "String" }
+    }
+  },
+
+  "sessionComplete": "Отлично!",
+  "modeCompleted": "Вы завершили режим {mode}",
+  "@modeCompleted": {
+    "placeholders": {
+      "mode": { "type": "String" }
+    }
+  },
+
+  "testTitle": "Тест",
+  "taskCounter": "Задание {current} / {total}",
+  "@taskCounter": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "matchWordsTask": "Сопоставьте слова с их переводами",
+  "selectHint": "Выберите...",
+  "choosePairsTask": "Выберите правильные пары",
+  "typeTranslationTask": "Введите перевод",
+  "typeTranslationHint": "Введите перевод",
+  "correctAnswerHint": "Правильно: {answer}",
+  "@correctAnswerHint": {
+    "placeholders": {
+      "answer": { "type": "String" }
+    }
+  },
+  "testComplete": "Тест завершён!",
+  "testScore": "{score} / {total} заданий выполнено верно",
+  "@testScore": {
+    "placeholders": {
+      "score": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+
+  "statisticsTitle": "Статистика",
+  "wordsLearnedLabel": "Изучено слов",
+  "cardsUnit": "карточек",
+  "lessonsCompletedLabel": "Пройдено уроков",
+  "outOf": "из {total}",
+  "@outOf": {
+    "placeholders": {
+      "total": { "type": "int" }
+    }
+  },
+  "lessonProgressTitle": "Прогресс по урокам",
+  "wordsProgress": "{learned} / {total} слов",
+  "@wordsProgress": {
+    "placeholders": {
+      "learned": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+
+  "settingsTitle": "Настройки",
+  "learningSettingsSection": "Настройки обучения",
+  "notificationsLabel": "Уведомления",
+  "notificationsSubtitle": "Напоминания о занятиях",
+  "soundEffectsLabel": "Звуковые эффекты",
+  "soundEffectsSubtitle": "Звуки при ответах",
+  "dailyGoalLabel": "Дневная цель",
+  "cardsPerDayUnit": "карточек в день",
+  "interfaceLanguageSection": "Язык интерфейса",
+  "aboutSection": "О приложении",
+  "versionLabel": "Версия",
+
+  "backToCard": "Вернуться к карточке",
+  "stageCompleted": "Этап пройден",
+  "testingRequired": "Тестирование",
+  "testingRequiredNote": "Все режимы пройдены — пройдите тест, чтобы завершить этап",
+  "testLockedMessage": "Сначала пройдите все режимы",
+  "retryMistakes": "Работа над ошибками",
+  "hasMistakesNote": "Были ошибки — при повторе покажут только их",
+  "mistakesTitle": "Есть ошибки",
+  "mistakeReviewNote": "Пройдите работу над ошибками, чтобы завершить этот режим",
+  "wrongCountNote": "Неверно: {wrong} из {total}",
+  "@wrongCountNote": {
+    "placeholders": {
+      "wrong": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "lastTimeMistakesTitle": "В прошлый раз были ошибки",
+  "lastTimeMistakesSubtitle": "Вы не смогли перевести эти слова:",
+  "mistakesCountBadge": "{count} ошибок",
+  "@mistakesCountBadge": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "startFresh": "Начать заново",
+
+  "stagesProgressLabel": "Режимы: {done} / 3",
+  "@stagesProgressLabel": {
+    "placeholders": {
+      "done": { "type": "int" }
+    }
+  },
+
+  "sectionLabel": "Раздел {number}",
+  "@sectionLabel": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "lessonsCountLabel": "{count} уроков",
+  "@lessonsCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "notStartedYet": "Ещё не начато",
+  "lessonsCompletedOf": "{completed} / {total} уроков пройдено",
+  "@lessonsCompletedOf": {
+    "placeholders": {
+      "completed": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "myCollections": "Мои подборки",
+  "wordsCountLabel": "{count} слов",
+  "@wordsCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "editLabel": "Редактировать",
+  "deleteLabel": "Удалить",
+  "deleteCollectionTitle": "Удалить подборку?",
+  "deleteCollectionConfirm": "«{title}» будет удалена безвозвратно.",
+  "@deleteCollectionConfirm": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "noCollections": "Нет подборок",
+  "noCollectionsHint": "Нажмите + чтобы создать свою\nподборку слов",
+
+  "feedbackButton": "Обратная связь",
+  "feedbackTitle": "Обратная связь",
+  "feedbackHint": "Напишите ваше сообщение...",
+  "feedbackSend": "Отправить",
+  "feedbackSent": "Спасибо! Сообщение отправлено.",
+  "feedbackCancel": "Отмена"
+}

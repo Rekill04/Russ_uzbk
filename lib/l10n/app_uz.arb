@@ -1,0 +1,163 @@
+{
+  "@@locale": "uz",
+
+  "appTitle": "Rus-O'zbek",
+
+  "navLessons": "Darslar",
+  "navStatistics": "Statistika",
+  "navProfile": "Profil",
+
+  "lessonsTitle": "Darslar",
+  "lessonProgressLabel": "{total} ta kartochka · O'rganildi: {learned}",
+  "lessonStart": "Boshlash",
+
+  "selectMode": "Rejimni tanlang",
+  "wordsInLesson": "Darsda {count} ta so'z",
+
+  "modeViewTitle": "Ko'rish",
+  "modeViewSubtitle": "So'zlarni ko'rish",
+  "modeViewDescription": "Yangi so'zlar bilan tanishing",
+
+  "modeLearnTitle": "O'rganish",
+  "modeLearnSubtitle": "O'rganish",
+  "modeLearnDescription": "So'z tarjimalarini yodlang",
+
+  "modePracticeTitle": "Mashq",
+  "modePracticeSubtitle": "Mashq",
+  "modePracticeDescription": "So'zlarni ruscha yozing",
+
+  "modeTestTitle": "Test",
+  "modeTestSubtitle": "Test",
+  "modeTestDescription": "Bilimingizni sinab ko'ring",
+
+  "tapToSeeTranslation": "Tarjimani ko'rish uchun bosing",
+  "showAll": "Hammasini ko'rsatish",
+  "buttonNext": "Keyingi",
+  "buttonFinish": "Tugatish",
+  "buttonCheck": "Tekshirish",
+  "buttonRepeat": "Qayta o'tish",
+  "buttonAnotherMode": "Boshqa rejimni tanlash",
+  "buttonBackToLessons": "Darslarga qaytish",
+  "buttonContinue": "Davom etish",
+
+  "chooseCorrectTranslation": "To'g'ri tarjimani tanlang",
+  "writeTranslationInRussian": "Ruscha tarjimani yozing",
+  "enterTranslationHint": "Tarjimani kiriting...",
+  "exampleLabel": "Misol:",
+
+  "answerCorrect": "To'g'ri!",
+  "answerWrong": "To'g'ri javob: {answer}",
+
+  "sessionComplete": "Ajoyib!",
+  "modeCompleted": "{mode} rejimi yakunlandi",
+
+  "testTitle": "Test",
+  "taskCounter": "{current} / {total} topshiriq",
+  "matchWordsTask": "So'zlarni tarjimasiga moslang",
+  "selectHint": "Tanlang...",
+  "choosePairsTask": "To'g'ri juftliklarni tanlang",
+  "typeTranslationTask": "Tarjimani kiriting",
+  "typeTranslationHint": "Tarjimani kiriting",
+  "correctAnswerHint": "To'g'ri: {answer}",
+  "testComplete": "Test yakunlandi!",
+  "testScore": "{score} / {total} ta topshiriq to'g'ri",
+
+  "statisticsTitle": "Statistika",
+  "wordsLearnedLabel": "O'rganilgan so'zlar",
+  "cardsUnit": "kartochka",
+  "lessonsCompletedLabel": "O'tilgan darslar",
+  "outOf": "{total} dan",
+  "lessonProgressTitle": "Darslar bo'yicha progress",
+  "wordsProgress": "{learned} / {total} so'z",
+
+  "settingsTitle": "Sozlamalar",
+  "learningSettingsSection": "O'qish sozlamalari",
+  "notificationsLabel": "Bildirishnomalar",
+  "notificationsSubtitle": "Dars eslatmalari",
+  "soundEffectsLabel": "Ovoz effektlari",
+  "soundEffectsSubtitle": "Javoblarda ovoz",
+  "dailyGoalLabel": "Kunlik maqsad",
+  "cardsPerDayUnit": "kuniga kartochka",
+  "interfaceLanguageSection": "Interfeys tili",
+  "aboutSection": "Ilova haqida",
+  "versionLabel": "Versiya",
+
+  "backToCard": "Kartaga qaytish",
+  "stageCompleted": "Bosqich yakunlandi",
+  "testingRequired": "Test topshiriq",
+  "testingRequiredNote": "Barcha rejimlar o'tildi — bosqichni yakunlash uchun testni o'ting",
+  "testLockedMessage": "Avval barcha rejimlarni o'ting",
+  "retryMistakes": "Xatolar ustida ishlash",
+  "hasMistakesNote": "Xatolar bor edi — takrorlashda faqat ular ko'rsatiladi",
+  "mistakesTitle": "Xatolar bor",
+  "mistakeReviewNote": "Bu rejimni yakunlash uchun xatolar ustida ishlang",
+  "wrongCountNote": "Noto'g'ri: {wrong} / {total}",
+  "@wrongCountNote": {
+    "placeholders": {
+      "wrong": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "lastTimeMistakesTitle": "O'tgan safar xatolar bor edi",
+  "lastTimeMistakesSubtitle": "Bu so'zlarni tarjima qila olmadingiz:",
+  "mistakesCountBadge": "O'tgan safardan {count} xato",
+  "@mistakesCountBadge": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "startFresh": "Yangidan boshlash",
+
+  "stagesProgressLabel": "Bosqichlar: {done} / 3",
+  "@stagesProgressLabel": {
+    "placeholders": {
+      "done": { "type": "int" }
+    }
+  },
+
+  "sectionLabel": "Bo'lim {number}",
+  "@sectionLabel": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "lessonsCountLabel": "{count} ta dars",
+  "@lessonsCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "notStartedYet": "Hali boshlanmagan",
+  "lessonsCompletedOf": "{completed} / {total} dars o'tildi",
+  "@lessonsCompletedOf": {
+    "placeholders": {
+      "completed": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "myCollections": "Mening to'plamlarim",
+  "wordsCountLabel": "{count} ta so'z",
+  "@wordsCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "editLabel": "Tahrirlash",
+  "deleteLabel": "O'chirish",
+  "deleteCollectionTitle": "To'plamni o'chirish?",
+  "deleteCollectionConfirm": "«{title}» butunlay o'chiriladi.",
+  "@deleteCollectionConfirm": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "noCollections": "To'plamlar yo'q",
+  "noCollectionsHint": "+ tugmasini bosib\nso'zlar to'plamini yarating",
+
+  "feedbackButton": "Fikr-mulohaza",
+  "feedbackTitle": "Fikr-mulohaza",
+  "feedbackHint": "Xabaringizni yozing...",
+  "feedbackSend": "Yuborish",
+  "feedbackSent": "Rahmat! Xabar yuborildi.",
+  "feedbackCancel": "Bekor qilish"
+}

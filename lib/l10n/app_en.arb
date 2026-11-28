@@ -1,0 +1,163 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Russian-Uzbek",
+
+  "navLessons": "Lessons",
+  "navStatistics": "Statistics",
+  "navProfile": "Profile",
+
+  "lessonsTitle": "Lessons",
+  "lessonProgressLabel": "{total} cards · Learned: {learned}",
+  "lessonStart": "Start",
+
+  "selectMode": "Select mode",
+  "wordsInLesson": "{count} words in lesson",
+
+  "modeViewTitle": "View",
+  "modeViewSubtitle": "Browse words",
+  "modeViewDescription": "Get acquainted with new words",
+
+  "modeLearnTitle": "Learn",
+  "modeLearnSubtitle": "Study",
+  "modeLearnDescription": "Memorize word translations",
+
+  "modePracticeTitle": "Practice",
+  "modePracticeSubtitle": "Practice",
+  "modePracticeDescription": "Write words in Russian",
+
+  "modeTestTitle": "Test",
+  "modeTestSubtitle": "Test",
+  "modeTestDescription": "Test your knowledge",
+
+  "tapToSeeTranslation": "Tap to see translation",
+  "showAll": "Show all",
+  "buttonNext": "Next",
+  "buttonFinish": "Finish",
+  "buttonCheck": "Check",
+  "buttonRepeat": "Repeat",
+  "buttonAnotherMode": "Choose another mode",
+  "buttonBackToLessons": "Back to lessons",
+  "buttonContinue": "Continue",
+
+  "chooseCorrectTranslation": "Choose the correct translation",
+  "writeTranslationInRussian": "Write the translation in Russian",
+  "enterTranslationHint": "Enter translation...",
+  "exampleLabel": "Example:",
+
+  "answerCorrect": "Correct!",
+  "answerWrong": "Correct answer: {answer}",
+
+  "sessionComplete": "Excellent!",
+  "modeCompleted": "You completed {mode} mode",
+
+  "testTitle": "Test",
+  "taskCounter": "Task {current} / {total}",
+  "matchWordsTask": "Match words to their translations",
+  "selectHint": "Select...",
+  "choosePairsTask": "Choose the correct pairs",
+  "typeTranslationTask": "Enter translation",
+  "typeTranslationHint": "Enter translation",
+  "correctAnswerHint": "Correct: {answer}",
+  "testComplete": "Test completed!",
+  "testScore": "{score} / {total} tasks correct",
+
+  "statisticsTitle": "Statistics",
+  "wordsLearnedLabel": "Words learned",
+  "cardsUnit": "cards",
+  "lessonsCompletedLabel": "Lessons completed",
+  "outOf": "of {total}",
+  "lessonProgressTitle": "Lesson progress",
+  "wordsProgress": "{learned} / {total} words",
+
+  "settingsTitle": "Settings",
+  "learningSettingsSection": "Learning settings",
+  "notificationsLabel": "Notifications",
+  "notificationsSubtitle": "Study reminders",
+  "soundEffectsLabel": "Sound effects",
+  "soundEffectsSubtitle": "Sounds on answers",
+  "dailyGoalLabel": "Daily goal",
+  "cardsPerDayUnit": "cards per day",
+  "interfaceLanguageSection": "Interface language",
+  "aboutSection": "About",
+  "versionLabel": "Version",
+
+  "backToCard": "Back to card",
+  "stageCompleted": "Stage complete",
+  "testingRequired": "Testing",
+  "testingRequiredNote": "All modes done — take the test to complete this stage",
+  "testLockedMessage": "Complete all modes first",
+  "retryMistakes": "Work on mistakes",
+  "hasMistakesNote": "You had mistakes — retry will show only those",
+  "mistakesTitle": "Mistakes found",
+  "mistakeReviewNote": "Complete work on mistakes to finish this mode",
+  "wrongCountNote": "Wrong: {wrong} of {total}",
+  "@wrongCountNote": {
+    "placeholders": {
+      "wrong": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "lastTimeMistakesTitle": "Mistakes from last time",
+  "lastTimeMistakesSubtitle": "You couldn't translate these words:",
+  "mistakesCountBadge": "{count} mistakes",
+  "@mistakesCountBadge": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "startFresh": "Start over",
+
+  "stagesProgressLabel": "Modes: {done} / 3",
+  "@stagesProgressLabel": {
+    "placeholders": {
+      "done": { "type": "int" }
+    }
+  },
+
+  "sectionLabel": "Section {number}",
+  "@sectionLabel": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "lessonsCountLabel": "{count} lessons",
+  "@lessonsCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "notStartedYet": "Not started yet",
+  "lessonsCompletedOf": "{completed} / {total} lessons done",
+  "@lessonsCompletedOf": {
+    "placeholders": {
+      "completed": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "myCollections": "My collections",
+  "wordsCountLabel": "{count} words",
+  "@wordsCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "editLabel": "Edit",
+  "deleteLabel": "Delete",
+  "deleteCollectionTitle": "Delete collection?",
+  "deleteCollectionConfirm": "«{title}» will be deleted permanently.",
+  "@deleteCollectionConfirm": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "noCollections": "No collections",
+  "noCollectionsHint": "Tap + to create your\nword collection",
+
+  "feedbackButton": "Feedback",
+  "feedbackTitle": "Feedback",
+  "feedbackHint": "Write your message...",
+  "feedbackSend": "Send",
+  "feedbackSent": "Thank you! Message sent.",
+  "feedbackCancel": "Cancel"
+}

@@ -1,0 +1,47 @@
+name: russian_uzbek
+description: "Русский-Узбек — приложение для изучения слов"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  cupertino_icons: ^1.0.8
+  confetti: ^0.7.0
+  flutter_riverpod: ^2.6.1
+  shared_preferences: ^2.3.2
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+  flutter_tts: ^4.2.0
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.15.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/sections/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/logo_1024.png"
+  adaptive_icon_background: "#059669"
+  adaptive_icon_foreground: "assets/icons/logo_1024.png"
+  remove_alpha_ios: true
