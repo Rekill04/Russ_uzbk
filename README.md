@@ -15,7 +15,7 @@ The project focuses on a modular architecture, multilingual support, and a consi
 - **Application settings** — local persistence of user preferences.
 - **Notifications** — notification service integration.
 
-| Home                      | Lesson                       | Practice                    |
+| Home                      | Lesson                       | Practice                    | Practice 2                   |
 | ------------------------- | ---------------------------- | --------------------------- | ---------------------------- |
 | ![](screenshots/home.png) | ![](screenshots/lessons.png) | ![](screenshots/lesson.png) | ![](screenshots/lesson2.png) |
 
